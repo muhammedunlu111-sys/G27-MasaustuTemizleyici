@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Temizleyici.DAL\Temizleyici.DAL.csproj" />
+    <ProjectReference Include="..\Temizleyici.Entities\Temizleyici.Entities.csproj" />
+  </ItemGroup>
+</Project>
