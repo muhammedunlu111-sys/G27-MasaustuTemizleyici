@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Temizleyici.BLL\Temizleyici.BLL.csproj" />
+    <ProjectReference Include="..\Temizleyici.DAL\Temizleyici.DAL.csproj" />
+    <ProjectReference Include="..\Temizleyici.Entities\Temizleyici.Entities.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="ayarlar.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
