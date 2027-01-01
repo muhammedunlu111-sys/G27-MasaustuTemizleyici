@@ -8,7 +8,6 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\Temizleyici.BLL\Temizleyici.BLL.csproj" />
-    <ProjectReference Include="..\Temizleyici.DAL\Temizleyici.DAL.csproj" />
     <ProjectReference Include="..\Temizleyici.Entities\Temizleyici.Entities.csproj" />
   </ItemGroup>
   <ItemGroup>
