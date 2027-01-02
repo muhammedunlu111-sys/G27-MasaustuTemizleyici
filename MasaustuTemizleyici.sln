@@ -1,0 +1,37 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Temizleyici.UI", "Temizleyici.UI\Temizleyici.UI.csproj", "{CEAE218B-2999-5E88-AC57-9441C92CED0D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Temizleyici.BLL", "Temizleyici.BLL\Temizleyici.BLL.csproj", "{217BE2CE-DE23-57A3-9B18-5BA1A12E46AE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Temizleyici.DAL", "Temizleyici.DAL\Temizleyici.DAL.csproj", "{FB0EFC1B-2525-53B4-9F5E-61346F33E66D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Temizleyici.Entities", "Temizleyici.Entities\Temizleyici.Entities.csproj", "{87E1FB3F-78EB-5E7D-8610-41F5092EEF8E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CEAE218B-2999-5E88-AC57-9441C92CED0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEAE218B-2999-5E88-AC57-9441C92CED0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEAE218B-2999-5E88-AC57-9441C92CED0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEAE218B-2999-5E88-AC57-9441C92CED0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{217BE2CE-DE23-57A3-9B18-5BA1A12E46AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{217BE2CE-DE23-57A3-9B18-5BA1A12E46AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{217BE2CE-DE23-57A3-9B18-5BA1A12E46AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{217BE2CE-DE23-57A3-9B18-5BA1A12E46AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB0EFC1B-2525-53B4-9F5E-61346F33E66D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB0EFC1B-2525-53B4-9F5E-61346F33E66D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB0EFC1B-2525-53B4-9F5E-61346F33E66D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB0EFC1B-2525-53B4-9F5E-61346F33E66D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87E1FB3F-78EB-5E7D-8610-41F5092EEF8E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87E1FB3F-78EB-5E7D-8610-41F5092EEF8E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87E1FB3F-78EB-5E7D-8610-41F5092EEF8E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87E1FB3F-78EB-5E7D-8610-41F5092EEF8E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

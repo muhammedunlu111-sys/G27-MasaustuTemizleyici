@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.user
+# Gerçek bağlantı bilgileri depoya girmez
+ayarlar.json
